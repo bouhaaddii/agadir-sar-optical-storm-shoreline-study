@@ -1,0 +1,4 @@
+﻿sensor,visual_decision_ACCEPT_REJECT,scene_roles
+S1,ACCEPT,24
+S2,ACCEPT,11
+S2,REJECT,13

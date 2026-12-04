@@ -1,0 +1,38 @@
+{
+  "source_candidate_rows": 86016,
+  "matched_event_sensitivity_rows": 96,
+  "events": [
+    "E0503",
+    "E0519",
+    "E0529",
+    "E0537",
+    "E0569",
+    "E0581",
+    "E0583",
+    "E0602",
+    "E0629",
+    "E0636",
+    "E0651",
+    "E0664"
+  ],
+  "polarizations": [
+    "VV",
+    "VH"
+  ],
+  "corridor_half_widths_m": [
+    100,
+    200,
+    400,
+    800
+  ],
+  "alongshore_block_width_m": 250.0,
+  "bootstrap_replicates": 2000,
+  "seed": 20261202,
+  "interpretation": "Exploratory sensitivity of S1 edge candidates selected within an S2-derived corridor; not validated shoreline displacement or a causal storm-response estimate.",
+  "outputs": {
+    "summary": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\S1_Corridor_Gradient_Sensitivity\\s1_event_corridor_candidate_pre_post_sensitivity.csv",
+    "paired_scanlines": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\S1_Corridor_Gradient_Sensitivity\\s1_event_corridor_candidate_pre_post_by_scanline.csv.gz",
+    "figure_png": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\S1_Corridor_Gradient_Sensitivity\\Figure_S1_corridor_candidate_displacement_sensitivity.png",
+    "figure_pdf": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\S1_Corridor_Gradient_Sensitivity\\Figure_S1_corridor_candidate_displacement_sensitivity.pdf"
+  }
+}

@@ -1,0 +1,1 @@
+Figure. Within-scene difference between the VV and VH candidate waterline eastings at matched raster rows. Red points denote the median; blue bars span the 10th–90th percentiles alongshore and represent spatial dispersion, not confidence intervals. Candidates are derived from uncalibrated source-intensity Otsu masks and do not constitute validation.

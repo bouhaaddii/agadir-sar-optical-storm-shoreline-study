@@ -1,0 +1,16 @@
+{
+  "selected_unique_products": 234,
+  "asset_rows_expected": 1638,
+  "assets_present_and_readable": 1638,
+  "assets_georeferenced": 1638,
+  "assets_with_matching_item_tags": 1638,
+  "assets_with_direct_source_pixel_transfer": 1638,
+  "assets_with_expected_sensor_georeferencing_tag": 1638,
+  "products_complete_for_requested_assets": 234,
+  "product_count_by_sensor": {
+    "S2": 234
+  },
+  "read_only": true,
+  "interpretation": "This checks file integrity and metadata only. It does not assess pixel-level image quality or accept shoreline candidates.",
+  "selection_file": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Data\\Manifests\\s2_multievent_6h_3d_download_selection.csv"
+}

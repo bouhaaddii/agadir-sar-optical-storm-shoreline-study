@@ -1,0 +1,18 @@
+{
+  "p95_events_total": 185,
+  "p95_events_duration_at_least_6h": 140,
+  "events_with_s2_pre_post_within_3d_and_duration_at_least_6h": 119,
+  "event_role_rows": 238,
+  "unique_s2_products_to_download_or_reuse": 234,
+  "unique_products_shared_by_multiple_event_roles": 4,
+  "maximum_pre_or_post_boundary_gap_hours": 71.35250666666667,
+  "selection_table": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Data\\Manifests\\s2_multievent_6h_3d_download_selection.csv",
+  "event_support_table": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_S2_Cohort\\multievent_s2_cohort_event_support.csv",
+  "eligibility": "P95 event, >=6 hours above threshold, nearest S2 scene before start and after end with each boundary gap <=72 hours",
+  "caveats": [
+    "Catalogue support does not establish clear coastal pixels, valid waterline extraction, or event impact.",
+    "selected_for_download=YES authorizes technical transfer only; all downloaded scenes require local SCL and visual review.",
+    "Adjacent events can share products; product reuse is recorded and must be handled in inference.",
+    "This cohort is an eligibility screen, not a final independent sample or causal design."
+  ]
+}

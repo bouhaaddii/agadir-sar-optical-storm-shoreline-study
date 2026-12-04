@@ -1,0 +1,3 @@
+Audit de l'axe des blocs spatiaux.
+L'extraction construit les candidats en parcourant les colonnes transversales une fois par rangée raster. Dans le produit traité, le northing suit les rangées à raison de 10 m par rangée pour les 33 événements. Une bande de 250 m correspond donc à environ 25 rangées contiguës le long de l'axe de prélèvement.
+Cette vérification confirme la cohérence géométrique de l'axe du bootstrap spatial tel qu'implémenté; elle ne valide ni les waterlines ni les incertitudes de datum, marée, runup, classification ou sélection.

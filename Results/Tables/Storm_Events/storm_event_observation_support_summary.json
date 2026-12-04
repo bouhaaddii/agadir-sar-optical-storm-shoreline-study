@@ -1,0 +1,120 @@
+{
+  "event_count_primary_P95": 185,
+  "support_window_days": 14,
+  "support_counts": {
+    "A_both_sensors_pre_and_post": 174,
+    "B_one_sensor_pre_and_post": 8,
+    "C_no_sensor_brackets_event": 3
+  },
+  "selected_for_download_count": 0,
+  "separation_sensitivity_hours": [
+    24,
+    48,
+    72,
+    96,
+    120
+  ],
+  "event_sensitivity": [
+    {
+      "node_id": "node_1",
+      "seasonal_threshold": "P95",
+      "minimum_separation_hours": 24,
+      "event_count": 246,
+      "median_exceedance_hours_per_cluster": 13.0,
+      "median_first_to_last_exceedance_span_hours": 20.0,
+      "maximum_first_to_last_exceedance_span_hours": 152.0,
+      "maximum_cluster_peak_VHM0_m": 4.499999899417162
+    },
+    {
+      "node_id": "node_1",
+      "seasonal_threshold": "P95",
+      "minimum_separation_hours": 48,
+      "event_count": 211,
+      "median_exceedance_hours_per_cluster": 14.0,
+      "median_first_to_last_exceedance_span_hours": 23.0,
+      "maximum_first_to_last_exceedance_span_hours": 237.0,
+      "maximum_cluster_peak_VHM0_m": 4.499999899417162
+    },
+    {
+      "node_id": "node_1",
+      "seasonal_threshold": "P95",
+      "minimum_separation_hours": 72,
+      "event_count": 185,
+      "median_exceedance_hours_per_cluster": 16.0,
+      "median_first_to_last_exceedance_span_hours": 27.0,
+      "maximum_first_to_last_exceedance_span_hours": 374.0,
+      "maximum_cluster_peak_VHM0_m": 4.499999899417162
+    },
+    {
+      "node_id": "node_1",
+      "seasonal_threshold": "P95",
+      "minimum_separation_hours": 96,
+      "event_count": 167,
+      "median_exceedance_hours_per_cluster": 18.0,
+      "median_first_to_last_exceedance_span_hours": 29.0,
+      "maximum_first_to_last_exceedance_span_hours": 467.0,
+      "maximum_cluster_peak_VHM0_m": 4.499999899417162
+    },
+    {
+      "node_id": "node_1",
+      "seasonal_threshold": "P95",
+      "minimum_separation_hours": 120,
+      "event_count": 158,
+      "median_exceedance_hours_per_cluster": 20.0,
+      "median_first_to_last_exceedance_span_hours": 30.0,
+      "maximum_first_to_last_exceedance_span_hours": 575.0,
+      "maximum_cluster_peak_VHM0_m": 4.499999899417162
+    },
+    {
+      "node_id": "node_2",
+      "seasonal_threshold": "P95",
+      "minimum_separation_hours": 24,
+      "event_count": 254,
+      "median_exceedance_hours_per_cluster": 13.0,
+      "median_first_to_last_exceedance_span_hours": 18.0,
+      "maximum_first_to_last_exceedance_span_hours": 152.0,
+      "maximum_cluster_peak_VHM0_m": 4.549999898299575
+    },
+    {
+      "node_id": "node_2",
+      "seasonal_threshold": "P95",
+      "minimum_separation_hours": 48,
+      "event_count": 215,
+      "median_exceedance_hours_per_cluster": 13.0,
+      "median_first_to_last_exceedance_span_hours": 24.0,
+      "maximum_first_to_last_exceedance_span_hours": 399.0,
+      "maximum_cluster_peak_VHM0_m": 4.549999898299575
+    },
+    {
+      "node_id": "node_2",
+      "seasonal_threshold": "P95",
+      "minimum_separation_hours": 72,
+      "event_count": 194,
+      "median_exceedance_hours_per_cluster": 13.5,
+      "median_first_to_last_exceedance_span_hours": 26.5,
+      "maximum_first_to_last_exceedance_span_hours": 399.0,
+      "maximum_cluster_peak_VHM0_m": 4.549999898299575
+    },
+    {
+      "node_id": "node_2",
+      "seasonal_threshold": "P95",
+      "minimum_separation_hours": 96,
+      "event_count": 174,
+      "median_exceedance_hours_per_cluster": 15.0,
+      "median_first_to_last_exceedance_span_hours": 29.0,
+      "maximum_first_to_last_exceedance_span_hours": 491.0,
+      "maximum_cluster_peak_VHM0_m": 4.549999898299575
+    },
+    {
+      "node_id": "node_2",
+      "seasonal_threshold": "P95",
+      "minimum_separation_hours": 120,
+      "event_count": 162,
+      "median_exceedance_hours_per_cluster": 16.5,
+      "median_first_to_last_exceedance_span_hours": 29.0,
+      "maximum_first_to_last_exceedance_span_hours": 637.0,
+      "maximum_cluster_peak_VHM0_m": 4.549999898299575
+    }
+  ],
+  "interpretation": "Scene counts are catalogue availability only. Tile cloud percentages do not replace local QA. No event or scene is automatically accepted, and no erosion, recovery, or sediment flux is inferred."
+}

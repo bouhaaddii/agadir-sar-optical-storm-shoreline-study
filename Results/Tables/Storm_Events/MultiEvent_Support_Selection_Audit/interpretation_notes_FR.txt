@@ -1,0 +1,4 @@
+Audit de l'attrition du support optique des événements P95.
+Les étapes comptent l'inventaire P95, le filtre de cohorte (durée minimale de 6 h et scènes pré/post), les paires visuellement retenues, puis les paires ayant des positions consensus.
+Les distributions décrivent le mécanisme de sélection de l'échantillon; elles ne constituent ni un test de différence d'impact, ni une validation de ligne de côte.
+Les associations et les comparaisons de déplacement restent conditionnelles aux événements pour lesquels les observations optiques ont un support exploitable.

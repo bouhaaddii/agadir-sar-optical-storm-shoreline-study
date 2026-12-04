@@ -1,0 +1,1 @@
+Comparaison VV/VH calculée sur les rangées communes d'une même scène. Le signe VV−VH indique la différence est-ouest; les percentiles décrivent la variabilité spatiale. Ce n'est pas une incertitude probabiliste et les lignes restent candidates issues des valeurs source non calibrées. Une divergence importante impose de garder les polarisations séparées.

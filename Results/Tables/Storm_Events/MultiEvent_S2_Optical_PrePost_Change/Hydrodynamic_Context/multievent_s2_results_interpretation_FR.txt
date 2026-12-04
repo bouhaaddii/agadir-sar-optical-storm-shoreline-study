@@ -1,0 +1,43 @@
+Synthèse des résultats multiévénementiels Sentinel-2 — Anza
+Mise à jour : 4 décembre 2026
+
+COHORTE ET SUPPORT
+Événements dans la cohorte de catalogue : 119.
+Événements avec une paire de scènes visuellement retenues : 36.
+Produits examinés pour extraction de candidats : 129.
+Scènes avec au moins un segment de consensus à 30 m : 123.
+Événements avec positions candidates communes pré/post : 33 / 119 (27.7%).
+Les paires utilisent 66 scènes distinctes; aucune scène n’est réutilisée entre les paires retenues.
+
+DÉPLACEMENTS CANDIDATS
+L’intervalle médian entre les acquisitions pré/post est de 5.0 jours; l’intervalle s’étend de 2.0 à 17.0 jours.
+La médiane des différences entre positions candidates, calculées comme médiane de blocs de 250 m, est de 10.0 m. Les médianes événementielles s’étendent de -57.5 à 105.0 m. Valeur positive : déplacement vers l’est, interprété ici comme terrestre.
+Ces résultats sont des différences de lignes d’eau optiques candidates, pas une mesure validée du recul, de l’accrétion ou d’un changement morphologique.
+
+CONTEXTE DU NIVEAU MARIN ET DE LA HOULE
+Les 33 paires ont un appariement aux heures IBI les plus proches avec un écart absolu maximal inférieur ou égal à 30 min. La cellule IBI de SSH la plus proche se situe à environ 1.94 km du centre de l’emprise; le nœud de houle le plus proche, à environ 1.02 km.
+L’association de Spearman entre le déplacement candidat et la variation d’anomalie SSH IBI est forte (ρ = 0.930; bootstrap par événements conditionnel à 5 000 répétitions : [0.820, 0.971]). L’association reste ρ = 0.930 aux trois cellules SSH humides contrôlées; le retrait successif d’un événement donne ρ entre 0.923 et 0.944.
+Les associations avec la différence de VHM0 sont faibles dans les deux cellules contrôlées (ρ = 0.035 et 0.019).
+La forte covariation déplacement–SSH est compatible avec une contribution du niveau d’eau à la position apparente des lignes optiques. Elle ne permet pas, seule, de quantifier cette contribution ou de la retrancher : IBI n’est pas un marégraphe local, son maillage est éloigné du rivage, et les pentes, le datum et le runup ne sont pas vérifiés.
+
+INTERPRÉTATION ET LIMITES
+Le résultat prioritaire est donc un diagnostic de confondement potentiel : les différences observées entre waterlines candidates co-varient fortement avec l’anomalie de niveau marin modélisée. Les 33 paires ne permettent pas de séparer cette composante des changements morphologiques éventuels. Les 86 événements sans positions communes sont non estimables à partir du support optique disponible; ils ne sont pas classés comme absence d’impact.
+Le bootstrap rééchantillonne les événements pour résumer la stabilité de la corrélation conditionnelle à cet échantillon et aux produits IBI. Il n’intègre ni incertitude des scènes, ni erreur de classification/géolocalisation, ni niveau marin local, ni setup/runup, ni sélection d’événements. Les coefficients sont descriptifs; aucune p-valeur, correction de ligne d’eau, attribution causale ou estimation de transport sédimentaire n’est produite.
+Les décisions visuelles sont un tri initial assisté et doivent être confirmées par le chercheur avant publication. Le consensus de méthodes et les sorties doivent rester décrits comme lignes candidates.
+
+SÉLECTION ET SUPPORT DES ÉVÉNEMENTS
+L’audit de support compte 185 événements P95, 119 dans la cohorte catalogue, 36 avec une paire visuellement retenue et 33 avec des positions communes. La cohorte initiale impose une durée minimale de 6 h et des scènes pré/post; la progression de la médiane VHM0 ne doit donc pas être attribuée uniquement à la qualité d’image.
+Le filtre de cohorte comprend les critères de durée et de disponibilité des scènes; l’échantillon de 33 événements ne représente pas automatiquement tous les événements P95.
+
+SENSIBILITÉ PARTIELLE DÉPLACEMENT–HOULE
+La corrélation de rang partielle déplacement–ΔVHM0 est 0.035 sans covariable, 0.479 après contrôle des rangs SSH et de l’intervalle des images, et 0.458 après ajout de l’écart aux limites d’événement. Ces associations conditionnelles varient avec le modèle descriptif et ne prouvent pas un effet indépendant de la houle.
+Les intervalles bootstrap associés sont conditionnels aux 33 événements retenus, aux scènes, aux candidats et au produit IBI; ils ne sont ni des tests de causalité ni une correction de waterline.
+
+AXE DES BLOCS SPATIAUX
+L’audit géométrique confirme que le northing varie de -10.00 m par rangée de 10 m (R² minimal = 1.000000); un bloc de 250 m correspond à environ 25 rangées contiguës. Les intervalles spatiaux sont cohérents avec cet axe de balayage, mais restent conditionnels aux candidats optiques.
+
+SENSIBILITÉ AU SUPPORT COMMUN MINIMAL
+En imposant un support commun minimal de 1 000 à 3 000 m, l’association déplacement–anomalie SSH reste entre ρ = 0.944 et 0.933 (n = 30 à 27). L’association brute avec ΔVHM0 varie de ρ = 0.035 à -0.007; elle reste proche de zéro. Les seuils sont des diagnostics de robustesse définis après l’analyse principale et ne remplacent pas la règle d’inclusion primaire.
+
+PRÉ-TRI VISUEL DES PAIRES PRÉ/POST
+Les 66 panneaux pré/post ont été parcourus à l’échelle des planches de contact; 12 panneaux de 12 événements sont signalés pour examen rapproché. Le cas prioritaire E0639 présente une scène post-événement nuageuse et seulement 90 m de positions communes (10 rangées). Ces drapeaux sont un pré-tri assisté, non des décisions d’acceptation ou de rejet; les analyses principales n’ont pas été modifiées.

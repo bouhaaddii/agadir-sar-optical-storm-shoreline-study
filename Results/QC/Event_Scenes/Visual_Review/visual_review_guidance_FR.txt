@@ -1,0 +1,6 @@
+Revue visuelle des scènes pilotes par événement.
+PDF: une page par événement; colonnes S2/S1 avant et après le pic de houle.
+S2: composition naturelle B04/B03/B02 et classification SCL. S1: VV/VH affichés avec un étirement local indépendant.
+Les contrastes sont seulement destinés à la visualisation. Les valeurs S1 ne sont pas calibrées en rétrodiffusion;
+aucune shoreline n’est extraite ou acceptée dans cette étape.
+Compléter la décision ACCEPT/REJECT et les champs QA dans le CSV après inspection de chaque page.

@@ -1,0 +1,38 @@
+{
+  "input": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Data\\Raw\\Forcing\\IBI_waves_Anza_hourly.nc",
+  "file_bytes": 1663510,
+  "dimensions": {
+    "time": 102120,
+    "latitude": 1,
+    "longitude": 2
+  },
+  "time_coordinate": "time",
+  "time_steps": 102120,
+  "time_start_utc": "2015-01-01 00:00:00+00:00",
+  "time_end_utc": "2026-08-25 23:00:00+00:00",
+  "time_steps_expected_hourly": true,
+  "latitude_coordinate": "latitude",
+  "longitude_coordinate": "longitude",
+  "AOI_center_wgs84": {
+    "longitude": -9.675,
+    "latitude": 30.45
+  },
+  "grid_nodes": 2,
+  "nearest_grid_node_distance_km_approx": 1.0238844063091812,
+  "VHM0_nodes_with_at_least_90_percent_valid_hours": 2,
+  "global_attributes": {
+    "Conventions": "CF-1.8",
+    "comment": "",
+    "contact": "https://marine.copernicus.eu/contact",
+    "domain_name": "IBI36",
+    "field_date": "20231227",
+    "field_type": "instantaneous",
+    "institution": "NOWSystems-MeteoFrance",
+    "licence": "https://marine.copernicus.eu/user-corner/service-commitments-and-licence",
+    "references": "http://marine.copernicus.eu/",
+    "source": "MFWAM-CY47R1",
+    "title": "CMEMS IBI MULTI-YEAR REANALYSIS: HOURLY WAVE PRODUCTS",
+    "copernicusmarine_version": "2.5.2"
+  },
+  "interpretation": "Regional wave forcing for event context; not surf-zone truth, a local gauge, or direct validation of beach response."
+}

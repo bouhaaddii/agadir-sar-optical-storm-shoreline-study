@@ -1,0 +1,43 @@
+{
+  "project_name": "Agadir_SAR_Optical_Storm_Shoreline_Study",
+  "timezone": "Africa/Casablanca",
+  "crs_geographic": "EPSG:4326",
+  "crs_projected": "EPSG:32629",
+  "date_start": "2015-01-01",
+  "date_end": "2026-11-30",
+  "sites": [
+    {
+      "site_id": "Anza_Agadir",
+      "status": "initial_inventory",
+      "bbox_wgs84": {
+        "west": -9.71,
+        "south": 30.43,
+        "east": -9.64,
+        "north": 30.47
+      }
+    },
+    {
+      "site_id": "Ras_El_Ma_Ras_Kebdana",
+      "status": "candidate_geometry_to_verify",
+      "bbox_wgs84": null
+    },
+    {
+      "site_id": "Third_morphotype_site",
+      "status": "select_after_catalogue_feasibility",
+      "bbox_wgs84": null
+    }
+  ],
+  "storm_event_rule": {
+    "primary": "seasonal 95th percentile of hourly significant wave height, sensitivity 90th and 97.5th",
+    "minimum_separation_hours": 72
+  },
+  "primary_sensor_pairing_hours": 24,
+  "minimum_paired_dates_per_site_for_pilot": 20,
+  "minimum_supported_events_for_event_model": 6,
+  "interpretation_constraints": [
+    "waterline is not an absolute datum shoreline",
+    "regional wave reanalysis is not a surf-zone gauge",
+    "no sediment flux or volume from shoreline positions alone",
+    "do not merge SAR and optical lines until sensor bias and uncertainty are assessed"
+  ]
+}

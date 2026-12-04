@@ -1,0 +1,15 @@
+{
+  "optical_paired_events": 11,
+  "exact_wave_scene_pair_matches": 11,
+  "exact_ssh_scene_pair_matches": 11,
+  "n_events_with_all_three_quantities": 11,
+  "median_image_interval_days": 10.0,
+  "median_absolute_modeled_ssh_change_m": 0.7888345718383789,
+  "median_absolute_wave_height_change_m": 0.1599999964237213,
+  "limits": [
+    "Only 11 paired Sentinel-2 events are available; associations are descriptive and exploratory.",
+    "IBI SSH is a regional model field, not a local gauge observation or vertical datum tie.",
+    "No shoreline correction is calculated because local water-level validation and beach-face slope are unavailable.",
+    "Candidate displacement is an optical waterline-position difference over multi-day image intervals, not an instantaneous storm response."
+  ]
+}

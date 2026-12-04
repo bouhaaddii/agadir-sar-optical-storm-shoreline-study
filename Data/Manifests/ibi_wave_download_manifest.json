@@ -1,0 +1,27 @@
+{
+  "dataset_id": "cmems_mod_ibi_wav_my_0.027deg_PT1H-i",
+  "catalogue_version": "202511",
+  "variables": [
+    "VHM0",
+    "VTPK",
+    "VMDR"
+  ],
+  "requested_start_utc": "2015-01-01T00:00:00+00:00",
+  "requested_end_utc": "2026-11-30T23:59:59+00:00",
+  "available_start_utc": "1980-01-01T00:00:00+00:00",
+  "available_end_utc": "2026-08-25T23:00:00+00:00",
+  "effective_start_utc": "2015-01-01T00:00:00+00:00",
+  "effective_end_utc": "2026-08-25T23:00:00+00:00",
+  "bbox_wgs84": {
+    "west": -9.71,
+    "south": 30.43,
+    "east": -9.64,
+    "north": 30.47
+  },
+  "dry_run": false,
+  "output_path": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Data\\Raw\\Forcing\\IBI_waves_Anza_hourly.nc",
+  "output_exists": true,
+  "output_bytes": 1663510,
+  "response": "file_path=WindowsPath('G:/Agadir_SAR_Optical_Storm_Shoreline_Study/Data/Raw/Forcing/IBI_waves_Anza_hourly.nc') output_directory=WindowsPath('G:/Agadir_SAR_Optical_Storm_Shoreline_Study/Data/Raw/Forcing') filename='IBI_waves_Anza_hourly.nc' file_size=1.9618778625954199 data_transfer_size=211.89764885496183 variables=['VHM0', 'VTPK', 'VMDR'] coordinates_extent=[GeographicalExtent(minimum=-9.694158554077148, maximum=-9.666379928588867, unit='degrees_east', coordinate_id='longitude'), GeographicalExtent(minimum=30.444580078125, maximum=30.444580078125, unit='degrees_north', coordinate_id='latitude'), TimeExtent(minimum='2015-01-01T00:00:00+00:00', maximum='2026-08-25T23:00:00+00:00', unit='iso8601', coordinate_id='time')] status='000' message='The request was successful.' file_status='DOWNLOADED' file_names=None",
+  "interpretation": "Regional model forcing; not a surf-zone measurement or a gauge validation."
+}

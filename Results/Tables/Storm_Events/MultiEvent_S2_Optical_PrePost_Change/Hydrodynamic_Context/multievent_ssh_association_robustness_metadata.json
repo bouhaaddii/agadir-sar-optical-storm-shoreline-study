@@ -1,0 +1,31 @@
+{
+  "paired_events": 33,
+  "unique_pre_post_scene_products": 66,
+  "scene_products_reused_across_pairs": 0,
+  "primary_ssh_spearman_rho": 0.9298905355437689,
+  "ssh_rho_across_three_supported_cells": [
+    0.9298905355437689,
+    0.9298905355437689,
+    0.9298905355437689
+  ],
+  "wave_height_rho_across_two_nearest_nodes": [
+    0.03526658866789237,
+    0.018637693337136833
+  ],
+  "bootstrap_replicates": 5000,
+  "bootstrap_seed": 20261204,
+  "conditional_95pct_event_bootstrap_interval": [
+    0.819733032894786,
+    0.9714754206453886
+  ],
+  "limitations": [
+    "Event bootstrap does not propagate model, shoreline extraction, water-level, runup, geolocation, datum, or selection uncertainty.",
+    "Regional IBI SSH is not a local gauge; correlation cannot distinguish morphology from water-level expression in optical waterlines.",
+    "No positional correction or causal model is fitted."
+  ],
+  "outputs": {
+    "robustness_table": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_S2_Optical_PrePost_Change\\Hydrodynamic_Context\\multievent_s2_forcing_association_robustness.csv",
+    "figure_png": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_S2_Optical_PrePost_Change\\Hydrodynamic_Context\\Figure_multievent_S2_SSH_association_bootstrap.png",
+    "figure_pdf": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_S2_Optical_PrePost_Change\\Hydrodynamic_Context\\Figure_multievent_S2_SSH_association_bootstrap.pdf"
+  }
+}

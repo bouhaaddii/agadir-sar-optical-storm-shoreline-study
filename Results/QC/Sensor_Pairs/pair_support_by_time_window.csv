@@ -1,0 +1,5 @@
+﻿maximum_gap_hours,pair_rows,same_utc_date_rows,distinct_pair_dates,distinct_sentinel1_items,distinct_sentinel2_items,s2_tile_cloud_le_20_percent,s2_tile_cloud_le_40_percent,s2_tile_cloud_le_60_percent,median_gap_hours,median_s2_tile_cloud_percent
+3,0,0,0,0,0,0,0,0,,
+6,206,206,206,206,206,103,146,168,4.629,20.390912
+12,419,419,417,419,417,231,312,353,7.279,17.14
+24,826,419,819,826,671,454,605,687,7.587,16.28

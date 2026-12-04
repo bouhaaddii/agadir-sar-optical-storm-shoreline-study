@@ -1,0 +1,22 @@
+{
+  "selection_rule": "Among events with both S1 and S2 catalogue scenes before and after within 7 days, choose one event per year with the greatest peak excess over its season-specific P95; break ties by hours above threshold.",
+  "purpose": "Technical workflow and QA pilot only; not a final event sample or inferential design.",
+  "pilot_events": 12,
+  "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "unique_scene_items": 48,
+  "selection_marked_yes": 48,
+  "caveat": "The pilot rule intentionally favors high exceedances and is unsuitable for estimating an unbiased storm-response distribution. Check local image quality, orbit compatibility, and within-scene QA."
+}

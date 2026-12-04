@@ -1,0 +1,55 @@
+{
+  "events_with_candidate_displacement": 33,
+  "events_with_all_primary_context_values": 33,
+  "events_with_all_forcing_matches_within_30min": 33,
+  "median_image_interval_days": 4.999976863425926,
+  "wave_nodes_km_from_AOI_center": [
+    1.0238844063091812,
+    1.9350330028011011
+  ],
+  "SSH_nodes_km_from_AOI_center": [
+    1.9417024405242935,
+    2.948964570148118,
+    3.9402553714221202
+  ],
+  "SSH_node_valid_fractions": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "wave_variables": {
+    "VHM0": {
+      "units": "m",
+      "standard_name": "sea_surface_wave_significant_height"
+    },
+    "VTPK": {
+      "units": "s",
+      "standard_name": "sea_surface_wave_period_at_variance_spectral_density_maximum"
+    },
+    "VMDR": {
+      "units": "degree",
+      "standard_name": "sea_surface_wave_from_direction"
+    }
+  },
+  "SSH_variables": {
+    "zos": {
+      "units": "m",
+      "standard_name": "sea_surface_height_above_geoid"
+    }
+  },
+  "limitations": [
+    "Only events with pre/post candidate positions are analyzed; selection is not random.",
+    "IBI wave and sea-level fields are regional model context, not beach-scale forcing or gauge observations.",
+    "SSH anomalies are relative to the available period mean at a fixed wet cell, not a local datum.",
+    "No shoreline water-level, setup/runup, geolocation, or classification correction is applied.",
+    "Associations are descriptive, with no p-values, causal claims, or sediment-flux estimates."
+  ],
+  "outputs": {
+    "scene_matchups": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_S2_Optical_PrePost_Change\\Hydrodynamic_Context\\multievent_s2_selected_scene_wave_ssh_context.csv",
+    "event_context": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_S2_Optical_PrePost_Change\\Hydrodynamic_Context\\multievent_s2_displacement_wave_ssh_context.csv",
+    "associations": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_S2_Optical_PrePost_Change\\Hydrodynamic_Context\\multievent_s2_descriptive_context_associations.csv",
+    "figure_png": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_S2_Optical_PrePost_Change\\Hydrodynamic_Context\\Figure_multievent_S2_displacement_hydrodynamic_context.png",
+    "figure_pdf": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_S2_Optical_PrePost_Change\\Hydrodynamic_Context\\Figure_multievent_S2_displacement_hydrodynamic_context.pdf",
+    "caption_en": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_S2_Optical_PrePost_Change\\Hydrodynamic_Context\\Figure_multievent_S2_displacement_hydrodynamic_context_caption_EN.txt"
+  }
+}

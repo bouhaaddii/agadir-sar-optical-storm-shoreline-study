@@ -1,0 +1,12 @@
+{
+  "input_pair_rows": 826,
+  "site_count": 1,
+  "minimum_gap_hours": 4.481,
+  "median_gap_hours": 7.587,
+  "same_date_pairs_within_6h": 206,
+  "pairs_within_6h": 206,
+  "pairs_within_6h_and_s2_tile_cloud_le_40": 146,
+  "distinct_s2_items_reused_in_pair_table": 151,
+  "extra_pair_rows_from_reused_s2_items": 155,
+  "caveat": "A <=6 h shortlist supports local pixel/visual QA only. It is not a simultaneous matchup; tile-level cloud cover cannot replace SCL checks; no line was selected or accepted."
+}

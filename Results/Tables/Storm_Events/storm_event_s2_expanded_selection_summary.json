@@ -1,0 +1,13 @@
+{
+  "pilot_events": 12,
+  "candidate_rows_within_each_14d_window": 124,
+  "unique_s2_products_within_windows": 124,
+  "unique_candidates_with_tile_cloud_le_40": 82,
+  "original_s2_pilot_products_retained": 24,
+  "expanded_selection_unique_products_all_sensors": 120,
+  "expanded_selection_s2_products": 96,
+  "expanded_selection_s1_products": 24,
+  "tile_cloud_screen_percent": 40.0,
+  "window_days_each_side": 14,
+  "interpretation": "Tile cloud is used only to prioritize additional candidates. All included scenes still require local SCL, coastal coverage, and visual review. No shoreline or storm impact is inferred."
+}

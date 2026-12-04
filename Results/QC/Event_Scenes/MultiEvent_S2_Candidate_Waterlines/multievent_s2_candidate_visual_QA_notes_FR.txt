@@ -1,0 +1,10 @@
+Revue visuelle de premier passage — candidats Sentinel-2 multiévénementiels
+Date de revue : 2 décembre 2026
+
+Les 129 pages du PDF Figure_S2_candidate_waterlines_QA.pdf ont été parcourues dans 17 planches de contact. Sur la plupart des dates, le bord terre-mer est visible et au moins deux des trois traces candidates suivent une partie importante de ce bord. Les écarts entre méthodes sont toutefois récurrents : NDWI > 0 peut suivre la limite externe de la zone de surf ou se décaler au large; Otsu peut créer des segments courts ou des retours abrupts; le contour SCL peut être fragmenté. Quelques pages présentent aussi nuages, écume, turbidité ou ombres.
+
+Décision de traitement : aucune méthode brute n’est déclarée « vérité ». Les positions ne sont conservées pour la série primaire que lorsqu’au moins deux méthodes ont une position à 30 m ou moins sur la même ligne de balayage; le segment doit contenir au moins 8 lignes et ne peut franchir plus de 2 lignes manquantes. Les seuils de 10, 20, 30, 50 et 100 m sont exportés pour l’analyse de sensibilité. Le résultat est un consensus optique provisoire, conditionné par des algorithmes issus de la même acquisition, et non une validation indépendante.
+
+Les planches examinées montrent notamment des divergences marquées de NDWI > 0 sur certaines scènes de 2026 et des artefacts locaux Otsu/SCL. Le filtre interméthodes retire les lignes qui ne sont pas corroborées; il ne corrige pas les décalages de niveau d’eau, le setup/runup, l’écume, la géolocalisation ou les effets de scène. Les scènes et les lignes restent à confirmer par l’analyste avant soumission ou publication.
+
+Résultat du filtre à 30 m : 123 scènes sur 129 possèdent au moins un segment de consensus; six n’en possèdent pas. 40 381 positions de lignes ont été produites dans le tableau ligne-par-scène-rôle, regroupées en 570 segments provisoires. La comparaison pré/post n’a trouvé des positions communes que pour 33 événements sur les 119 du cohort. Les 86 événements restants sont non estimables avec ce support optique; ils ne représentent pas une absence de réponse.

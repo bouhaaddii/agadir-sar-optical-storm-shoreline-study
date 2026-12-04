@@ -1,0 +1,31 @@
+{
+  "dataset_id": "cmems_mod_ibi_phy-ssh_my_0.027deg_PT1H-m",
+  "catalogue_version": "202511",
+  "variable": "zos",
+  "requested_scene_dates": 96,
+  "requested_start_utc": "2015-12-19T00:00:00+00:00",
+  "requested_end_utc": "2026-01-10T23:59:59+00:00",
+  "available_start_utc": "1993-01-01T00:00:00+00:00",
+  "available_end_utc": "2026-09-01T23:00:00+00:00",
+  "effective_start_utc": "2015-12-19T00:00:00+00:00",
+  "effective_end_utc": "2026-01-10T23:59:59+00:00",
+  "original_aoi_wgs84": {
+    "west": -9.71,
+    "south": 30.43,
+    "east": -9.64,
+    "north": 30.47
+  },
+  "model_support_bbox_wgs84": {
+    "west": -9.790000000000001,
+    "south": 30.35,
+    "east": -9.56,
+    "north": 30.549999999999997
+  },
+  "model_support_buffer_deg": 0.08,
+  "dry_run": false,
+  "output_path": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Data\\Raw\\Forcing\\IBI_ssh_Anza_scene_times_hourly_expanded.nc",
+  "output_exists": true,
+  "output_bytes": 20138540,
+  "response": "file_path=WindowsPath('G:/Agadir_SAR_Optical_Storm_Shoreline_Study/Data/Raw/Forcing/IBI_ssh_Anza_scene_times_hourly_expanded.nc') output_directory=WindowsPath('G:/Agadir_SAR_Optical_Storm_Shoreline_Study/Data/Raw/Forcing') filename='IBI_ssh_Anza_scene_times_hourly_expanded.nc' file_size=19.54361832061069 data_transfer_size=89.75047328244275 variables=['zos'] coordinates_extent=[GeographicalExtent(minimum=-9.777000427246094, maximum=-9.582550048828125, unit='degrees_east', coordinate_id='longitude'), GeographicalExtent(minimum=30.35993003845215, maximum=30.526601791381836, unit='degrees_north', coordinate_id='latitude'), TimeExtent(minimum='2015-12-19T00:00:00+00:00', maximum='2026-01-10T23:00:00+00:00', unit='iso8601', coordinate_id='time')] status='000' message='The request was successful.' file_status='DOWNLOADED' file_names=None",
+  "interpretation": "Regional hourly model SSH above geoid; relative anomalies only, not local gauge validation or a datum tie."
+}

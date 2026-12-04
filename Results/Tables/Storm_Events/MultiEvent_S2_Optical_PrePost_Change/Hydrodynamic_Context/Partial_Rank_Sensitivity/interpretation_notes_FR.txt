@@ -1,0 +1,4 @@
+Sensibilité de l'association partielle de rang entre le déplacement optique candidat et ΔVHM0.
+Le calcul résidualise les rangs du déplacement et de ΔVHM0 par rapport aux rangs du SSH relatif et, dans les variantes, à l'intervalle entre acquisitions et à l'écart moyen aux limites de l'événement.
+Une association partielle différente de l'association brute indique une dépendance à la structure des covariables; elle n'identifie pas un effet hydrodynamique indépendant. L'effectif est limité à 33 événements sélectionnés et le SSH provient d'un produit régional. Les intervalles bootstrap et les plages leave-one-event-out sont conditionnels à cet échantillon.
+Ne pas interpréter ces résultats comme une correction de waterline, une preuve de causalité, une estimation de recul/accrétion, ou un flux sédimentaire.

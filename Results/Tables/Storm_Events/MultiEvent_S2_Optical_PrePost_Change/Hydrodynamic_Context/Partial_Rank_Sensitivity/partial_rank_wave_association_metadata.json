@@ -1,0 +1,13 @@
+{
+  "input": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_S2_Optical_PrePost_Change\\Hydrodynamic_Context\\multievent_s2_displacement_wave_ssh_context.csv",
+  "n_events": 33,
+  "bootstrap_replicates": 5000,
+  "seed": 4604,
+  "method": "Spearman-like partial rank association from correlations of residualized ranks; event-row bootstrap and leave-one-event-out sensitivity.",
+  "caveat": "Exploratory conditional association only; not a causal effect, waterline correction, or independent validation.",
+  "outputs": {
+    "table": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_S2_Optical_PrePost_Change\\Hydrodynamic_Context\\Partial_Rank_Sensitivity\\partial_rank_wave_association_sensitivity.csv",
+    "figure_png": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_S2_Optical_PrePost_Change\\Hydrodynamic_Context\\Partial_Rank_Sensitivity\\Figure_partial_rank_wave_association_sensitivity.png",
+    "figure_pdf": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_S2_Optical_PrePost_Change\\Hydrodynamic_Context\\Partial_Rank_Sensitivity\\Figure_partial_rank_wave_association_sensitivity.pdf"
+  }
+}

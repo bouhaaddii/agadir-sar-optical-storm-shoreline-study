@@ -1,0 +1,49 @@
+{
+  "wave_file": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Data\\Raw\\Forcing\\IBI_waves_Anza_hourly.nc",
+  "time_steps": 102120,
+  "coverage_start_utc": "2015-01-01T00:00:00+00:00",
+  "coverage_end_utc": "2026-08-25T23:00:00+00:00",
+  "reviewed_unique_scene_roles": 96,
+  "unique_sensor_event_pairs_with_prepost": 23,
+  "nodes": [
+    {
+      "rank": 1,
+      "longitude": -9.666379928588867,
+      "latitude": 30.444580078125,
+      "distance_km": 1.0238844063091812
+    },
+    {
+      "rank": 2,
+      "longitude": -9.694158554077148,
+      "latitude": 30.444580078125,
+      "distance_km": 1.9350330028011011
+    }
+  ],
+  "variables_units": {
+    "VHM0": "m",
+    "VTPK": "s",
+    "VMDR": "degree"
+  },
+  "dataset_attributes": {
+    "Conventions": "CF-1.8",
+    "comment": "",
+    "contact": "https://marine.copernicus.eu/contact",
+    "domain_name": "IBI36",
+    "field_date": "20231227",
+    "field_type": "instantaneous",
+    "institution": "NOWSystems-MeteoFrance",
+    "licence": "https://marine.copernicus.eu/user-corner/service-commitments-and-licence",
+    "references": "http://marine.copernicus.eu/",
+    "source": "MFWAM-CY47R1",
+    "title": "CMEMS IBI MULTI-YEAR REANALYSIS: HOURLY WAVE PRODUCTS",
+    "copernicusmarine_version": "2.5.2"
+  },
+  "method": "Nearest hourly IBI wave values at the two grid nodes closest to the configured AOI center; no temporal or spatial interpolation.",
+  "interpretation": "Regional reanalysis context only; not a local gauge, surf-zone observation, setup/runup correction, or shoreline validation.",
+  "outputs": {
+    "scene_matchups": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\Scene_Wave_Context\\accepted_scene_ibi_wave_nearest_hour_two_nodes.csv",
+    "prepost_context": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\Scene_Wave_Context\\event_prepost_wave_context.csv",
+    "figure_png": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\Scene_Wave_Context\\Figure_scene_acquisition_wave_context.png",
+    "figure_pdf": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\Scene_Wave_Context\\Figure_scene_acquisition_wave_context.pdf"
+  }
+}

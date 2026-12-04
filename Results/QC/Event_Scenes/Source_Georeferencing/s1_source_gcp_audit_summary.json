@@ -1,0 +1,13 @@
+{
+  "selected_unique_s1_products": 24,
+  "products_with_usable_epsg4326_gcps_covering_aoi": 24,
+  "products_failed": 0,
+  "aoi_wgs84": {
+    "west": -9.71,
+    "south": 30.43,
+    "east": -9.64,
+    "north": 30.47
+  },
+  "read_only_metadata_audit": true,
+  "note": "Only remote metadata/GCP records were read; no Sentinel-1 pixels or local output files were changed."
+}

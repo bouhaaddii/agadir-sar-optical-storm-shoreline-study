@@ -1,0 +1,14 @@
+{
+  "accepted_s1_scene_roles": 24,
+  "processed_scene_roles": 24,
+  "candidate_segments": 48,
+  "candidate_transition_points": 21552,
+  "method": "per-scene Otsu threshold on log10 of source COG values, 3x3 median filter, water component connected to western AOI edge, row-wise outer boundary",
+  "source_calibration": "The input rasters are source COG values and were not calibrated here to sigma0/gamma0; threshold values are scene-relative.",
+  "outputs": {
+    "quality": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\QC\\Event_Scenes\\S1_Candidate_Waterlines\\s1_candidate_waterline_quality.csv",
+    "lines": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\QC\\Event_Scenes\\S1_Candidate_Waterlines\\s1_candidate_waterlines_WGS84.geojson",
+    "points": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\QC\\Event_Scenes\\S1_Candidate_Waterlines\\s1_candidate_transitions_UTM29N.csv.gz",
+    "qa_pdf": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\QC\\Event_Scenes\\S1_Candidate_Waterlines\\Figure_S1_candidate_waterlines_QA.pdf"
+  }
+}

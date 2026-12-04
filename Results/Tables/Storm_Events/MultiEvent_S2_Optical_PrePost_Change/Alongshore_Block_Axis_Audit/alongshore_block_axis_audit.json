@@ -1,0 +1,13 @@
+{
+  "events_audited": 33,
+  "median_northing_slope_m_per_row": -9.999999999998977,
+  "slope_range_m_per_row": [
+    -10.000000000043173,
+    -9.999999999992774
+  ],
+  "minimum_row_to_northing_R2": 1.0,
+  "maximum_linear_residual_m": 3.725290298461914e-09,
+  "median_row_pitch_m": 10.0,
+  "expected_raster_rows_per_250m_block": 25.0,
+  "interpretation": "Candidate extraction scans cross-shore columns once per raster row. For this common 10 m grid, northing is a linear proxy for the row-axis sampling direction; the 250 m northing bins therefore group contiguous alongshore rows. This verifies block-axis consistency, not that the optical lines are validated shorelines."
+}

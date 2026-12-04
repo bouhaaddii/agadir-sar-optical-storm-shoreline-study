@@ -1,0 +1,17 @@
+{
+  "full_P95_events": 185,
+  "catalogue_pre_post_events": 119,
+  "visually_retained_pre_post_events": 36,
+  "consensus_position_pairs": 33,
+  "stages_are_nested": true,
+  "input_peak_intensity_variable": "peak_VHM0_m",
+  "inference": "Descriptive selection-support audit; no hypothesis test or causal estimate.",
+  "outputs": {
+    "summary": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_Support_Selection_Audit\\multievent_support_attrition_summary.csv",
+    "season": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_Support_Selection_Audit\\multievent_support_attrition_by_season.csv",
+    "year": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_Support_Selection_Audit\\multievent_support_attrition_by_year.csv",
+    "membership": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_Support_Selection_Audit\\multievent_support_attrition_event_membership.csv",
+    "figure_png": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_Support_Selection_Audit\\Figure_multievent_support_attrition.png",
+    "figure_pdf": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_Support_Selection_Audit\\Figure_multievent_support_attrition.pdf"
+  }
+}

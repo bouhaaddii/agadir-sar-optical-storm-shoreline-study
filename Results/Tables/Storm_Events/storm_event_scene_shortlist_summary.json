@@ -1,0 +1,21 @@
+{
+  "events": 185,
+  "primary_window_days_each_side": 7,
+  "window_days_tested": [
+    3,
+    7,
+    14,
+    30
+  ],
+  "support_counts": {
+    "both_sensors_pre_post_within_3d": 62,
+    "both_sensors_pre_post_within_7d": 157,
+    "both_sensors_pre_post_within_14d": 174,
+    "both_sensors_pre_post_within_30d": 178,
+    "events_with_any_scene_roles_within_7d": 183,
+    "scene_rows_in_nearest_scene_table": 685,
+    "unique_nearest_scene_items": 638,
+    "download_selections_marked_yes": 0
+  },
+  "interpretation": "Scene-table coverage counts catalog items only. They do not establish pixel-level quality, valid shoreline extraction, or event impact. No scene was marked for download automatically."
+}

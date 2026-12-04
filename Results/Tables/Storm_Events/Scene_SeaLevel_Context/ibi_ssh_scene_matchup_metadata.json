@@ -1,0 +1,66 @@
+{
+  "input": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Data\\Raw\\Forcing\\IBI_ssh_Anza_scene_times_hourly_expanded.nc",
+  "time_count": 88224,
+  "start_utc": "2015-12-19T00:00:00+00:00",
+  "end_utc": "2026-01-10T23:00:00+00:00",
+  "variable": "zos",
+  "units": "m",
+  "standard_name": "sea_surface_height_above_geoid",
+  "valid_cell_threshold": 0.95,
+  "scene_roles": 96,
+  "wet_cells_selected": 3,
+  "wet_cells": [
+    {
+      "rank": 1,
+      "longitude": -9.69366455078125,
+      "latitude": 30.443265914916992,
+      "distance_km": 1.9417024405242935,
+      "valid_fraction": 1.0,
+      "period_mean_zos_m": -0.2731644809246063
+    },
+    {
+      "rank": 2,
+      "longitude": -9.69366455078125,
+      "latitude": 30.471044540405273,
+      "distance_km": 2.948964570148118,
+      "valid_fraction": 1.0,
+      "period_mean_zos_m": -0.2730420231819153
+    },
+    {
+      "rank": 3,
+      "longitude": -9.665885925292969,
+      "latitude": 30.41548728942871,
+      "distance_km": 3.9402553714221202,
+      "valid_fraction": 1.0,
+      "period_mean_zos_m": -0.27248287200927734
+    }
+  ],
+  "nearest_hour_max_abs_gap_min": 25.350399999999997,
+  "events_with_prepost_by_sensor": 23,
+  "period_mean_scope": "mean over downloaded subset period at each selected grid cell",
+  "method": "Nearest valid hourly zos at the three closest cells with >=95% time support; anomalies are cell-specific zos minus the mean over the downloaded period.",
+  "limitations": "Regional model only; cell spacing cannot resolve the surf zone; no local tide-gauge validation, datum tie, setup/runup correction, or shoreline correction.",
+  "global_attributes": {
+    "Conventions": "CF-1.8",
+    "comment": "",
+    "contact": "https://marine.copernicus.eu/contact",
+    "domain_name": "IBI36",
+    "field_date": "20250805",
+    "field_type": "mean",
+    "forecast_range": "01-day_interim",
+    "forecast_type": "interim",
+    "institution": "NOW Systems (Spain)",
+    "licence": "https://marine.copernicus.eu/user-corner/service-commitments-and-licence",
+    "references": "http://marine.copernicus.eu/",
+    "source": "NEMO3.6",
+    "title": "Ocean surface hourly mean fields for the Iberia-Biscay-Ireland (IBI) region",
+    "copernicusmarine_version": "2.5.2"
+  },
+  "outputs": {
+    "scene_matchups": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\Scene_SeaLevel_Context\\accepted_scene_ibi_ssh_wet_cells.csv",
+    "prepost": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\Scene_SeaLevel_Context\\event_prepost_ibi_ssh_relative_anomalies.csv",
+    "wet_cell_support": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\Scene_SeaLevel_Context\\ibi_ssh_wet_cell_support.csv",
+    "figure_png": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\Scene_SeaLevel_Context\\Figure_scene_ibi_ssh_relative_anomalies.png",
+    "figure_pdf": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\Scene_SeaLevel_Context\\Figure_scene_ibi_ssh_relative_anomalies.pdf"
+  }
+}

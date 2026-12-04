@@ -1,0 +1,19 @@
+{
+  "input": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_S2_Optical_PrePost_Change\\Hydrodynamic_Context\\multievent_s2_displacement_wave_ssh_context.csv",
+  "visual_review_input": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\QC\\MultiEvent_PrePost_Visual_Review\\pre_post_scene_visual_review.csv",
+  "events_in_primary_context_table": 33,
+  "events_with_any_visual_flag": 12,
+  "events_below_1000m_common_support": 3,
+  "events_below_four_250m_blocks": 2,
+  "thresholds_m": [
+    0,
+    250,
+    500,
+    1000,
+    2000,
+    3000
+  ],
+  "replicates_per_estimate": 5000,
+  "seed": 20261204,
+  "interpretation": "Post hoc support thresholds are robustness diagnostics, not replacement primary inclusion rules. Event-level bootstrap intervals are conditional and do not include scene, waterline, datum, or forcing uncertainty."
+}

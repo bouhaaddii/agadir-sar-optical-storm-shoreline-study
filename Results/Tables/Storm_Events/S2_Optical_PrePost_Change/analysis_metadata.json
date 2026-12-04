@@ -1,0 +1,18 @@
+{
+  "events": 12,
+  "events_with_supported_pre_and_post": 11,
+  "events_without_supported_pair": [
+    "E0519"
+  ],
+  "block_width_m": 250.0,
+  "bootstrap_replicates": 2000,
+  "seed": 20261202,
+  "candidate_tolerance_m": 30,
+  "caveat": "Intervals describe alongshore block sampling conditional on candidate shorelines; they exclude tide, runup, scene selection, method, geolocation and event-attribution uncertainty.",
+  "outputs": {
+    "summary": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\S2_Optical_PrePost_Change\\s2_event_pre_post_candidate_displacement_summary.csv",
+    "row_pairs": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\S2_Optical_PrePost_Change\\s2_event_pre_post_candidate_displacement_by_row.csv.gz",
+    "figure_png": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\S2_Optical_PrePost_Change\\Figure_S2_event_pre_post_candidate_displacement.png",
+    "figure_pdf": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\S2_Optical_PrePost_Change\\Figure_S2_event_pre_post_candidate_displacement.pdf"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "accepted_s1_scene_roles": 24,
+  "optical_reference_scanlines": 437,
+  "minimum_optical_scene_support_per_scanline": 5,
+  "corridor_half_widths_m": [
+    100,
+    200,
+    400,
+    800
+  ],
+  "method": "strongest eastward source-intensity increase within each S2-derived broad search band; VV and VH separately; 1x3 median filter; 4-pixel cross-shore side windows",
+  "interpretation": "The S2 multi-scene median is only a search prior. This procedure does not validate the SAR boundary, calibrate backscatter, correct tide/runup, or estimate storm causality.",
+  "outputs": {
+    "candidates": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\QC\\Event_Scenes\\S1_Corridor_Gradient_Candidates\\s1_corridor_gradient_candidates_UTM29N.csv.gz",
+    "summary": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\QC\\Event_Scenes\\S1_Corridor_Gradient_Candidates\\s1_corridor_gradient_scene_summary.csv",
+    "qa_pdf": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\QC\\Event_Scenes\\S1_Corridor_Gradient_Candidates\\Figure_S1_corridor_gradient_candidate_QA.pdf"
+  }
+}

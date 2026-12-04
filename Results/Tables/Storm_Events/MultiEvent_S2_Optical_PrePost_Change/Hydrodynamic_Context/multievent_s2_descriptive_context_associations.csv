@@ -1,0 +1,5 @@
+﻿context,variable,n_events,spearman_rho,inference
+IBI relative sea-level anomaly change,post_minus_pre_zos_period_anomaly_m,33,0.9298905355437689,descriptive only; no p-value or causal interpretation
+IBI significant wave height change,post_minus_pre_VHM0_m,33,0.03526658866789237,descriptive only; no p-value or causal interpretation
+Pre/post image interval,pre_post_scene_interval_days,33,0.13232467188625147,descriptive only; no p-value or causal interpretation
+P95 event peak significant wave height,peak_VHM0_m,33,0.06477766723744269,descriptive only; no p-value or causal interpretation

@@ -1,0 +1,5 @@
+comparison,n_events,spearman_rho_descriptive,p_value,interpretation
+candidate displacement vs modeled relative SSH change,11,0.9454545454545454,not computed,exploratory association only; no causal or correction inference
+absolute candidate displacement vs absolute modeled relative SSH change,11,0.6970405327946539,not computed,exploratory association only; no causal or correction inference
+candidate displacement vs wave-height change,11,0.3826889199656924,not computed,exploratory association only; no causal or correction inference
+absolute candidate displacement vs absolute wave-height change,11,-0.0958904109589041,not computed,exploratory association only; no causal or correction inference

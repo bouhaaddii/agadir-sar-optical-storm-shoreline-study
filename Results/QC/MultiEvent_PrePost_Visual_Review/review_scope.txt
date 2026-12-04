@@ -1,0 +1,4 @@
+Visual comparison sheets for the 33 paired events (66 pre/post scene panels).
+The existing candidate selection and analysis outputs are unchanged.
+A first-pass visual screening was made from the contact sheets. FLAG_FOR_CLOSE_REVIEW entries are prioritised below.
+NO_GROSS_ARTIFACT_AT_SHEET_SCALE is not an acceptance decision or positional validation. Existing candidate selections and analyses were not changed.

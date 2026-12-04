@@ -1,0 +1,19 @@
+REVUE VISUELLE DES SCENES SENTINEL-2 ALTERNATIVES
+
+72 scenes candidates were visually reviewed from natural-color RGB (B04/B03/B02) and SCL (20 m).
+Decision: 64 ACCEPT and 8 REJECT; 4 accepted scenes contain notable local cloud/cirrus fractions and require pixel-level SCL masking.
+
+Rule: ACCEPT means the coastal land-water boundary appears traceable in the AOI and is not substantially obscured by cloud or shadow. REJECT means cloud/shadow obstruction or missing boundary continuity makes the scene unsuitable for the current candidate extraction stage.
+High catalogue tile-cloud percentage was not an automatic rejection criterion when local RGB/SCL showed a usable coast. Conversely, visible local cloud contamination over the coast led to rejection even if the tile-cloud value was low.
+
+Rejections:
+- 2017-05-30 | S2B_MSIL2A_20170530T112109_N0500_R037_T29RMP_20231112T061427 | Dense cloud cover across the AOI and coastal zone; waterline is obscured.
+- 2017-06-04 | S2A_MSIL2A_20170604T112121_N0500_R037_T29RMP_20231112T010859 | Cloud cover obscures substantial portions of the nearshore/coastal boundary.
+- 2017-06-09 | S2B_MSIL2A_20170609T112119_N0500_R037_T29RMP_20231113T191448 | Cloud-dominated scene; no dependable land-water boundary is visible.
+- 2018-03-16 | S2B_MSIL2A_20180316T112109_N0500_R037_T29RMP_20230914T125709 | Cloud and cloud-shadow patches overlap the coast and obscure a substantial shoreline segment.
+- 2020-01-02 | S2B_MSIL2A_20200102T111349_N0500_R137_T29RMP_20230425T161126 | Cloud-dominated scene; continuous coastal boundary cannot be screened reliably.
+- 2023-11-02 | S2B_MSIL2A_20231102T111129_N0510_R137_T29RMP_20241108T162718 | Dense cloud cover masks the coast and land-water boundary.
+- 2026-01-13 | S2B_MSIL2A_20260113T112329_N0511_R037_T29RMP_20260113T135747 | Cloud and shadow contamination overlap the nearshore/coastal strip; boundary continuity is unreliable.
+- 2026-01-15 | S2C_MSIL2A_20260115T111421_N0511_R137_T29RMP_20260115T145818 | Cloud-dominated scene with extensive coastal/nearshore obstruction.
+
+Scope note: these are first-pass visual usability decisions for preparing candidate waterlines. They do not validate line position, quantify storm response, or replace independent shoreline validation. Cloud-free-looking scenes remain subject to local SCL masking and downstream continuity/coverage checks.

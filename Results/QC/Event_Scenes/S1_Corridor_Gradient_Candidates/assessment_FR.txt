@@ -1,0 +1,27 @@
+Évaluation de faisabilité des candidats de frontière Sentinel‑1
+Date de traitement : 2 décembre 2026
+
+DONNÉES ET TRAITEMENT
+24 rôles-scènes Sentinel‑1 ont été traités en VV et VH séparément. Les 24 actifs VV ont la même grille : EPSG:32629, 449 lignes × 676 colonnes, pixel de 10 m. Le repère optique est la médiane multi-scène des candidats Sentinel‑2 concordants, agrégée par ligne; au moins cinq produits S2 contribuent à chaque ligne retenue. Ce repère est un a priori spatial, pas une vérité terrain indépendante.
+
+Le Script 27 sélectionne le contraste d’intensité source le plus fort orienté vers l’est dans des bandes de demi-largeur 100, 200, 400 et 800 m. Les valeurs S1 sont des valeurs source uint16 sans unité ni calibration radiométrique dans ces traitements; elles ne sont pas des sigma0/gamma0. Tous les traitements conservent VV et VH séparés.
+
+RÉSULTATS OBSERVÉS
+- 86 016 positions candidates ont été écrites; 24 scènes-rôles, deux polarisations et quatre largeurs.
+- La couverture médiane des lignes est de 99,8 % (448 lignes par couche en médiane). Cette couverture élevée est en partie imposée par la règle qui choisit un maximum de contraste dans chaque ligne; elle ne mesure pas la qualité de la limite détectée.
+- La médiane de la distance absolue au repère optique augmente lorsque la bande s’élargit : environ 65 m à ±100 m, 105–115 m à ±200 m, 236–245 m à ±400 m, et 350–431 m à ±800 m, selon la polarisation.
+- Dans Script 28, la médiane des 12 différences événementielles de coordonnées est proche de zéro pour les bandes étroites : VV 2,5 m (±100 m) et 12,5 m (±200 m); VH 0 m (±100 m) et 10 m (±200 m). Ces agrégats ne signifient pas une absence de mouvement physique : la sélection est contrainte par un repère optique commun.
+- La dispersion événementielle augmente avec la largeur. Des différences individuelles atteignent environ 470 m; la plage entre largeurs d’un événement atteint 480 m. Les résultats VV et VH peuvent aussi diverger.
+- Les intervalles par blocs sont conditionnels au choix du contraste, au repère optique et aux lignes échantillonnées. Ils ne propagent pas les erreurs de marée, d’angle d’incidence, de vent, de calibration, de géolocalisation, d’algorithme ou de référence optique.
+
+DÉCISION SCIENTIFIQUE
+Ne pas traiter ces sorties comme une série de rivage SAR validée, ne pas les utiliser pour annoncer un recul ou une accrétion mesurée, et ne pas estimer un effet causal de tempête ou un temps de récupération. Elles constituent un audit de faisabilité et une analyse de sensibilité. Pour les employer comme résultat principal, il faudrait calibrer le rétrodiffusé, établir indépendamment la limite terre-mer, quantifier la marée et les effets d’état de mer, puis valider les positions sur une référence indépendante ou des observations terrain.
+
+FICHIERS
+- Script : Scripts/27_extract_s1_corridor_gradient_candidates.py
+- Script : Scripts/28_s1_event_displacement_corridor_sensitivity.py
+- Candidats : s1_corridor_gradient_candidates_UTM29N.csv.gz
+- Résumé par scène : s1_corridor_gradient_scene_summary.csv
+- Sensibilité pré/post : ../../../Tables/Storm_Events/S1_Corridor_Gradient_Sensitivity/s1_event_corridor_candidate_pre_post_sensitivity.csv
+- QA : Figure_S1_corridor_gradient_candidate_QA.pdf
+- Figure de sensibilité : ../../../Tables/Storm_Events/S1_Corridor_Gradient_Sensitivity/Figure_S1_corridor_candidate_displacement_sensitivity.pdf

@@ -1,0 +1,282 @@
+{
+  "catalogue_eligible_events": 119,
+  "events_with_review_accepted_scene_pair": 36,
+  "products_available_for_candidate_extraction": 129,
+  "scenes_with_30m_consensus": 123,
+  "events_with_pre_post_candidate_positions": 33,
+  "paired_event_fraction_of_eligible_cohort": 0.2773109243697479,
+  "unique_scenes_in_candidate_pairs": 66,
+  "scene_products_reused_across_pairs": 0,
+  "median_pre_post_image_interval_days": 4.999976863425926,
+  "median_candidate_shift_m": 9.99999999992724,
+  "candidate_shift_range_m": [
+    -57.49999999991269,
+    104.99999999982538
+  ],
+  "spearman_shift_vs_ibi_ssh_change": 0.9298905355437689,
+  "ssh_event_bootstrap_conditional_95pct_interval": [
+    0.819733032894786,
+    0.9714754206453886
+  ],
+  "ssh_leave_one_event_out_rho_range": [
+    0.923105127147061,
+    0.9443680728875414
+  ],
+  "ssh_rho_three_supported_cells": [
+    0.9298905355437689,
+    0.9298905355437689,
+    0.9298905355437689
+  ],
+  "wave_height_change_rho_two_nodes": [
+    0.03526658866789237,
+    0.018637693337136833
+  ],
+  "all_forcing_matches_within_30min": 33,
+  "caveat": "Candidate optical waterline differences are strongly associated with regional IBI SSH changes; available data do not separate morphologic change from variable water-level expression. No correction, causal effect, or sediment flux is estimated.",
+  "support_selection_event_counts": {
+    "All P95 events": 185,
+    "Catalogue pre/post scenes": 119,
+    "Visually retained pre/post": 36,
+    "Consensus positions paired": 33
+  },
+  "support_selection_median_peak_VHM0_m": {
+    "All P95 events": 1.9299999568611383,
+    "Catalogue pre/post scenes": 2.029999954625964,
+    "Visually retained pre/post": 2.1549999518319964,
+    "Consensus positions paired": 2.1699999514967203
+  },
+  "support_selection_median_hours_above_threshold": {
+    "All P95 events": 16.0,
+    "Catalogue pre/post scenes": 27.0,
+    "Visually retained pre/post": 32.5,
+    "Consensus positions paired": 33.0
+  },
+  "partial_rank_wave_associations": {
+    "Unadjusted": {
+      "rho": 0.03526658866789237,
+      "event_bootstrap_95pct_interval": [
+        -0.32729544859089443,
+        0.3910157011917223
+      ],
+      "leave_one_event_out_range": [
+        -0.032080659945004586,
+        0.12007332722273145
+      ]
+    },
+    "Adjusted for SSH anomaly": {
+      "rho": 0.42690566912093963,
+      "event_bootstrap_95pct_interval": [
+        -0.004043495903306393,
+        0.6732916574788678
+      ],
+      "leave_one_event_out_range": [
+        0.33077284177519417,
+        0.4901508731800723
+      ]
+    },
+    "Adjusted for SSH + image interval": {
+      "rho": 0.47875414523823195,
+      "event_bootstrap_95pct_interval": [
+        0.06672257161749341,
+        0.7250804479898278
+      ],
+      "leave_one_event_out_range": [
+        0.3412642899913057,
+        0.555309162228145
+      ]
+    },
+    "Adjusted for SSH + image interval + event-boundary gap": {
+      "rho": 0.45785632117069097,
+      "event_bootstrap_95pct_interval": [
+        0.033745320510191724,
+        0.7176021587638155
+      ],
+      "leave_one_event_out_range": [
+        0.2849610831410931,
+        0.507211240916466
+      ]
+    }
+  },
+  "alongshore_block_axis_audit": {
+    "events_audited": 33,
+    "median_northing_slope_m_per_row": -9.999999999998977,
+    "minimum_row_to_northing_R2": 1.0,
+    "expected_raster_rows_per_250m_block": 25.0
+  },
+  "minimum_common_support_associations": [
+    {
+      "minimum_common_support_m": 0,
+      "association": "candidate shift vs IBI SSH anomaly",
+      "n_events": 33,
+      "spearman_rho": 0.9298905355437689,
+      "event_bootstrap_95pct_interval": [
+        0.819733032894786,
+        0.9714754206453886
+      ],
+      "leave_one_event_out_range": [
+        0.923105127147061,
+        0.9443680728875414
+      ]
+    },
+    {
+      "minimum_common_support_m": 0,
+      "association": "candidate shift vs delta VHM0",
+      "n_events": 33,
+      "spearman_rho": 0.03526658866789237,
+      "event_bootstrap_95pct_interval": [
+        -0.32837274674852895,
+        0.4011247581464503
+      ],
+      "leave_one_event_out_range": [
+        -0.032080659945004586,
+        0.12007332722273145
+      ]
+    },
+    {
+      "minimum_common_support_m": 250,
+      "association": "candidate shift vs IBI SSH anomaly",
+      "n_events": 32,
+      "spearman_rho": 0.9249381397108956,
+      "event_bootstrap_95pct_interval": [
+        0.8071736943172755,
+        0.9683710619152452
+      ],
+      "leave_one_event_out_range": [
+        0.917431197322931,
+        0.9408206520239113
+      ]
+    },
+    {
+      "minimum_common_support_m": 250,
+      "association": "candidate shift vs delta VHM0",
+      "n_events": 32,
+      "spearman_rho": 0.03483043079743355,
+      "event_bootstrap_95pct_interval": [
+        -0.33028515641406747,
+        0.39415972182977865
+      ],
+      "leave_one_event_out_range": [
+        -0.03347449082476305,
+        0.12220205686630367
+      ]
+    },
+    {
+      "minimum_common_support_m": 500,
+      "association": "candidate shift vs IBI SSH anomaly",
+      "n_events": 31,
+      "spearman_rho": 0.9408206520239113,
+      "event_bootstrap_95pct_interval": [
+        0.8428705520426143,
+        0.9737513306025385
+      ],
+      "leave_one_event_out_range": [
+        0.9346979699623106,
+        0.9565023977310102
+      ]
+    },
+    {
+      "minimum_common_support_m": 500,
+      "association": "candidate shift vs delta VHM0",
+      "n_events": 31,
+      "spearman_rho": 0.05283323250655373,
+      "event_bootstrap_95pct_interval": [
+        -0.3061063061819332,
+        0.4158199026230439
+      ],
+      "leave_one_event_out_range": [
+        -0.014463729417000448,
+        0.14485981308411217
+      ]
+    },
+    {
+      "minimum_common_support_m": 1000,
+      "association": "candidate shift vs IBI SSH anomaly",
+      "n_events": 30,
+      "spearman_rho": 0.9440427247203247,
+      "event_bootstrap_95pct_interval": [
+        0.8545822713303395,
+        0.975807263476943
+      ],
+      "leave_one_event_out_range": [
+        0.9380465645730511,
+        0.9572607536583184
+      ]
+    },
+    {
+      "minimum_common_support_m": 1000,
+      "association": "candidate shift vs delta VHM0",
+      "n_events": 30,
+      "spearman_rho": 0.032265242545616385,
+      "event_bootstrap_95pct_interval": [
+        -0.3518747215444681,
+        0.41746039368399956
+      ],
+      "leave_one_event_out_range": [
+        -0.04434589800443459,
+        0.1330376940133038
+      ]
+    },
+    {
+      "minimum_common_support_m": 2000,
+      "association": "candidate shift vs IBI SSH anomaly",
+      "n_events": 29,
+      "spearman_rho": 0.9410025936630922,
+      "event_bootstrap_95pct_interval": [
+        0.8448962965504245,
+        0.9762437978810196
+      ],
+      "leave_one_event_out_range": [
+        0.9344464299906756,
+        0.9557958211855416
+      ]
+    },
+    {
+      "minimum_common_support_m": 2000,
+      "association": "candidate shift vs delta VHM0",
+      "n_events": 29,
+      "spearman_rho": 0.007883715200788373,
+      "event_bootstrap_95pct_interval": [
+        -0.38918087751108327,
+        0.4099907383342642
+      ],
+      "leave_one_event_out_range": [
+        -0.07226936764303313,
+        0.11990145086230497
+      ]
+    },
+    {
+      "minimum_common_support_m": 3000,
+      "association": "candidate shift vs IBI SSH anomaly",
+      "n_events": 27,
+      "spearman_rho": 0.9334554334554335,
+      "event_bootstrap_95pct_interval": [
+        0.8224144098000903,
+        0.9729729729729728
+      ],
+      "leave_one_event_out_range": [
+        0.9254700854700854,
+        0.9514529914529914
+      ]
+    },
+    {
+      "minimum_common_support_m": 3000,
+      "association": "candidate shift vs delta VHM0",
+      "n_events": 27,
+      "spearman_rho": -0.006716531905454755,
+      "event_bootstrap_95pct_interval": [
+        -0.43000742129521136,
+        0.40608196340487307
+      ],
+      "leave_one_event_out_range": [
+        -0.09198153664951511,
+        0.11249786452673038
+      ]
+    }
+  ],
+  "preliminary_visual_review": {
+    "scene_panels_reviewed_at_contact_sheet_scale": 66,
+    "scene_panels_flagged_for_close_review": 12,
+    "unique_events_with_visual_flags": 12,
+    "selection_decisions_changed": false
+  }
+}

@@ -1,0 +1,17 @@
+stage,season,events,percent_within_stage
+All P95 events,DJF,42,22.7027027027027
+All P95 events,MAM,40,21.62162162162162
+All P95 events,JJA,66,35.67567567567568
+All P95 events,SON,37,20.0
+Catalogue pre/post scenes,DJF,29,24.369747899159663
+Catalogue pre/post scenes,MAM,27,22.689075630252102
+Catalogue pre/post scenes,JJA,40,33.61344537815126
+Catalogue pre/post scenes,SON,23,19.327731092436974
+Visually retained pre/post,DJF,13,36.111111111111114
+Visually retained pre/post,MAM,9,25.0
+Visually retained pre/post,JJA,5,13.88888888888889
+Visually retained pre/post,SON,9,25.0
+Consensus positions paired,DJF,13,39.39393939393939
+Consensus positions paired,MAM,8,24.242424242424242
+Consensus positions paired,JJA,3,9.090909090909092
+Consensus positions paired,SON,9,27.272727272727273

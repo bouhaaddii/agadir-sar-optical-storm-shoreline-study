@@ -1,0 +1,23 @@
+# Python environment and transient files
+.venv/
+__pycache__/
+*.py[cod]
+*.part
+*.log
+.env
+.env.*
+
+# Local literature and submission materials (kept outside the project repository)
+References/
+Submission/
+
+# Local review caches and temporary exports
+QA/
+tmp/
+_document_review*/
+
+# Operating-system/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

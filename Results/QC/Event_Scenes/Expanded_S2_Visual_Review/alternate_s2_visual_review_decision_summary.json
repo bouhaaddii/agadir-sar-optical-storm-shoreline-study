@@ -1,0 +1,9 @@
+{
+  "scenes_reviewed": 72,
+  "accepted": 64,
+  "rejected": 8,
+  "accepted_with_local_cloud_caution": 4,
+  "reviewed_on": "2026-12-02",
+  "criteria": "Accept only where the AOI has a visually traceable coastal land-water boundary with no major cloud/shadow obstruction; use local SCL alongside RGB. Catalogue tile-cloud percentage alone is not decisive. Reject cloud-obscured or non-continuous coastal boundary scenes.",
+  "scope": "Visual screening for candidate generation only. It is not positional validation, shoreline truth, or proof that the scene captures storm impact."
+}

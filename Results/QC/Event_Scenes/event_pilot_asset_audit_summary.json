@@ -1,0 +1,16 @@
+{
+  "selected_unique_products": 48,
+  "asset_rows_expected": 216,
+  "assets_present_and_readable": 216,
+  "assets_georeferenced": 216,
+  "assets_with_matching_item_tags": 216,
+  "assets_with_direct_source_pixel_transfer": 216,
+  "assets_with_expected_sensor_georeferencing_tag": 216,
+  "products_complete_for_requested_assets": 48,
+  "product_count_by_sensor": {
+    "S2": 24,
+    "S1": 24
+  },
+  "read_only": true,
+  "interpretation": "This checks file integrity and metadata only. It does not assess pixel-level image quality or accept shoreline candidates."
+}

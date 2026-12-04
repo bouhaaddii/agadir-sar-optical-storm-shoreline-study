@@ -1,0 +1,31 @@
+{
+  "wave_file": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Data\\Raw\\Forcing\\IBI_waves_Anza_hourly.nc",
+  "analysis_period_utc": [
+    "2015-01-01T00:00:00+00:00",
+    "2026-08-25T23:00:00+00:00"
+  ],
+  "primary_node": {
+    "node_id": "node_1",
+    "longitude": -9.666379928588867,
+    "latitude": 30.444580078125,
+    "distance_from_AOI_center_km_approx": 1.0238844063091812
+  },
+  "eligible_grid_nodes": 2,
+  "percentiles": {
+    "P90": 0.9,
+    "P95": 0.95,
+    "P97_5": 0.975
+  },
+  "minimum_peak_separation_hours": 72,
+  "event_count_primary_P95": 185,
+  "event_counts_by_node_threshold": {
+    "node_1_P90": 247,
+    "node_1_P95": 185,
+    "node_1_P97_5": 112,
+    "node_2_P90": 242,
+    "node_2_P95": 194,
+    "node_2_P97_5": 115
+  },
+  "event_definition": "Season-specific hourly VHM0 quantile; contiguous exceedance clusters separated by less than the configured 72 h are merged. Event candidates are forcing thresholds, not measured beach impacts.",
+  "interpretation": "The closest of two adjacent regional model cells is primary; the other wet cell and P90/P97.5 are sensitivities. Event dates require review against model support and scene coverage."
+}

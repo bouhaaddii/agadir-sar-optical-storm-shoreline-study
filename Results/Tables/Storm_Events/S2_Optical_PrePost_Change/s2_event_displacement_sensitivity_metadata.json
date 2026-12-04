@@ -1,0 +1,21 @@
+{
+  "agreement_tolerances_m": [
+    10,
+    20,
+    30,
+    50,
+    100
+  ],
+  "alongshore_block_widths_m": [
+    100.0,
+    250.0,
+    500.0,
+    750.0
+  ],
+  "bootstrap_replicates": 2000,
+  "seed": 20261203,
+  "minimum_segment_rows": 8,
+  "maximum_bridged_row_gap": 2,
+  "output": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\S2_Optical_PrePost_Change\\s2_event_displacement_tolerance_blockwidth_sensitivity.csv",
+  "interpretation": "This assesses method-agreement tolerance and alongshore block-width sensitivity conditional on the selected scenes. It does not propagate tide, runup, image geolocation, storm attribution or scene-selection uncertainty."
+}

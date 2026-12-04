@@ -1,0 +1,20 @@
+{
+  "accepted_scenes_input": 75,
+  "processed_scenes": 75,
+  "scenes_with_missing_or_low_support": 0,
+  "methods": [
+    "NDWI_zero",
+    "NDWI_Otsu",
+    "SCL_water"
+  ],
+  "scene_specific_otsu": true,
+  "ocean_connectivity": "water components touching the western edge are retained before row-wise eastward water-to-land transition sampling",
+  "crs": "EPSG:32629",
+  "outputs": {
+    "line_geojson_wgs84": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\QC\\Event_Scenes\\S2_Candidate_Waterlines\\s2_candidate_waterlines_WGS84.geojson",
+    "point_geojson_wgs84": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\QC\\Event_Scenes\\S2_Candidate_Waterlines\\s2_candidate_transition_points_WGS84.geojson",
+    "quality_csv": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\QC\\Event_Scenes\\S2_Candidate_Waterlines\\s2_candidate_waterline_quality.csv",
+    "qa_pdf": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\QC\\Event_Scenes\\S2_Candidate_Waterlines\\Figure_S2_candidate_waterlines_QA.pdf"
+  },
+  "limitation": "These are candidate optical waterlines for visual and continuity review. They are not accepted shorelines, validated positions, or direct measurements of beach response."
+}

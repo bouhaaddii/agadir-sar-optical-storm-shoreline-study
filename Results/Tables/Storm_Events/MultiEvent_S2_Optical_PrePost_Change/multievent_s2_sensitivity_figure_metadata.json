@@ -1,0 +1,29 @@
+{
+  "agreement_thresholds_m": [
+    10,
+    20,
+    30,
+    50,
+    100
+  ],
+  "supported_events": [
+    33,
+    33,
+    33,
+    34,
+    34
+  ],
+  "primary_threshold_m": 30,
+  "block_widths_m": [
+    100.0,
+    250.0,
+    500.0,
+    750.0
+  ],
+  "primary_event_count": 33,
+  "outputs": {
+    "png": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_S2_Optical_PrePost_Change\\Figure_multievent_S2_displacement_sensitivity.png",
+    "pdf": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_S2_Optical_PrePost_Change\\Figure_multievent_S2_displacement_sensitivity.pdf",
+    "caption_en": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\MultiEvent_S2_Optical_PrePost_Change\\Figure_multievent_S2_displacement_sensitivity_caption_EN.txt"
+  }
+}

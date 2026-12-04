@@ -1,0 +1,9 @@
+Diagnostic conjoint des déplacements optiques, de la houle IBI et du SSH IBI
+
+Paires Sentinel-2 appariées exactement par identifiants de scènes : 11.
+Appariements exacts avec houle : 11; avec SSH : 11.
+Intervalle médian entre images : 10.0 jours.
+Les corrélations de Spearman sont descriptives et aucun p-value n’est calculé. Avec seulement onze événements, elles ne constituent pas un test confirmatoire.
+Le SSH IBI est un contexte régional modélisé, centré sur la période analysée. Ce n’est ni un marégraphe local ni un raccordement de datum.
+Aucune correction de waterline par le niveau d’eau n’est appliquée : le niveau local et la pente de plage ne sont pas validés ici.
+Les déplacements sont des différences entre positions candidates sur des images séparées de plusieurs jours; ils ne mesurent ni l’effet instantané d’une tempête, ni une récupération causale, ni un flux sédimentaire.

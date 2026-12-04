@@ -1,0 +1,16 @@
+{
+  "original_pilot_s2_accepted_scenes": 11,
+  "alternate_s2_scenes_reviewed": 72,
+  "alternate_s2_scenes_accepted": 64,
+  "accepted_unique_s2_scenes": 75,
+  "accepted_event_role_assignments": 75,
+  "pilot_events": 12,
+  "events_with_accepted_s2_pre_and_post": 12,
+  "events_without_complete_s2_pair": [],
+  "outputs": {
+    "scene_inventory": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\Expanded_S2_Review_Integration\\accepted_s2_scene_inventory.csv",
+    "event_role_assignments": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\Expanded_S2_Review_Integration\\accepted_s2_event_role_assignments.csv",
+    "support": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\Expanded_S2_Review_Integration\\s2_pre_post_event_support.csv"
+  },
+  "caveat": "This is visual usability support for candidate extraction, not shoreline validation or evidence of a storm response. All accepted scenes still require pixel-level SCL masking and downstream spatial-continuity checks."
+}

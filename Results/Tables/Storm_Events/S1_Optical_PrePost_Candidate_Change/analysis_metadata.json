@@ -1,0 +1,15 @@
+{
+  "events": 12,
+  "event_polarization_pairs": 24,
+  "supported_pairs": 24,
+  "block_width_m": 250.0,
+  "bootstrap_replicates": 2000,
+  "seed": 20261204,
+  "interpretation": "Descriptive candidate displacement only; VV and VH are not fused and no causal or validation claim is supported.",
+  "outputs": {
+    "summary": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\S1_Optical_PrePost_Candidate_Change\\s1_event_pre_post_candidate_displacement_by_polarization.csv",
+    "rows": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\S1_Optical_PrePost_Candidate_Change\\s1_event_pre_post_candidate_displacement_by_row.csv.gz",
+    "figure_png": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\S1_Optical_PrePost_Candidate_Change\\Figure_S1_event_pre_post_candidate_displacement.png",
+    "figure_pdf": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\Tables\\Storm_Events\\S1_Optical_PrePost_Candidate_Change\\Figure_S1_event_pre_post_candidate_displacement.pdf"
+  }
+}

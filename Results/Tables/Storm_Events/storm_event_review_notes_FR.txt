@@ -1,0 +1,7 @@
+Revue des événements P95 — Anza
+
+Le fichier storm_event_review_template.csv contient une ligne par événement candidat. La classe A signale au moins une scène Sentinel-1 et Sentinel-2 avant ET après l'événement dans une fenêtre de 14 jours. La classe B indique qu'un seul capteur encadre l'événement; la classe C indique qu'aucun capteur ne le fait.
+
+Ces classes décrivent seulement la disponibilité du catalogue. Elles ne valident ni les waterlines ni l'impact morphologique. L'imagerie Sentinel-2 exige un contrôle nuage/pixel; les observations radar exigent le contrôle de géométrie et de marée. Toutes les lignes restent NOT_REVIEWED et selected_for_download=NO jusqu'à la revue des quicklooks et de la couverture locale.
+
+La table storm_event_separation_sensitivity.csv recalcule le nombre et la durée apparente des clusters P95 pour des séparations de 24, 48, 72, 96 et 120 h. Elle évalue la dépendance à la règle de regroupement; elle ne constitue pas une validation indépendante du forçage IBI.

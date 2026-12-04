@@ -1,0 +1,21 @@
+{
+  "accepted_scenes": 129,
+  "scenes_with_candidate_points": 126,
+  "scenes_with_consensus_segments": 123,
+  "scenes_without_any_consensus_segment": 6,
+  "consensus_segments": 570,
+  "consensus_rows": 40381,
+  "tolerances_m": [
+    10,
+    20,
+    30,
+    50,
+    100
+  ],
+  "primary_candidate_tolerance_m": 30,
+  "outputs": {
+    "scene_table": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\QC\\Event_Scenes\\MultiEvent_S2_Candidate_Waterlines\\Method_Agreement\\s2_candidate_method_agreement_by_scene.csv",
+    "consensus_geojson": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\QC\\Event_Scenes\\MultiEvent_S2_Candidate_Waterlines\\Method_Agreement\\s2_candidate_method_consensus_30m_WGS84.geojson",
+    "consensus_positions_csv": "G:\\Agadir_SAR_Optical_Storm_Shoreline_Study\\Results\\QC\\Event_Scenes\\MultiEvent_S2_Candidate_Waterlines\\Method_Agreement\\s2_candidate_method_consensus_30m_positions.csv"
+  }
+}
